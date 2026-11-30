@@ -1,6 +1,6 @@
 cask "finderright" do
-  version "1.14.0"
-  sha256 "ecc85975aefd990f217c88570978f7643b8d39314dc5a2f0f6a7a710ba9bdfe8"
+  version "1.14.1"
+  sha256 "f8a8a5f7cb4186f6784ac9793ee6bb9fa6beb796c152947dd362100cc74d9f12"
 
   url "https://github.com/funny-dog/FinderRight/releases/download/v#{version}/FinderRight-v#{version}.zip"
   name "FinderRight"
