@@ -1,6 +1,6 @@
 cask "oneleaf" do
-  version "1.0.0"
-  sha256 "331fe626f33f0b69b44d27fd5d6e14facf993ec1716163bb16b1a25b3af416cd"
+  version "1.0.1"
+  sha256 "4e9b178581cf56289a59f93ec27082e3272423b4e3e77377b179979d6acfd413"
 
   url "https://github.com/funny-dog/OneLeaf/releases/download/v#{version}/OneLeaf-v#{version}.zip"
   name "OneLeaf"
