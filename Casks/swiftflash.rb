@@ -1,6 +1,6 @@
 cask "swiftflash" do
-  version "1.2.1"
-  sha256 "0e2b9f92b65b1418257dabb43baff3ad6e86627cdf549673b142f80d887a5592"
+  version "1.3.0"
+  sha256 "3010a994d0fa5c6c7992ac9b703b7202ab60e436e9d010333b329c2c89c7b382"
 
   url "https://github.com/funny-dog/SwiftFlash/releases/download/v#{version}/SwiftFlash-v#{version}.zip"
   name "SwiftFlash"
